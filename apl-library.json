@@ -1,0 +1,20 @@
+{
+  "name": "pyamit",
+  "package": "pyamit",
+  "version": "1.0.0",
+  "title": "مكتبة pyamit للغة APL",
+  "description": "مكتبة pyamit للغة APL. كلمات عربية للغة APL تلف حزمة pyamit.",
+  "entry": "pyamit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyamit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyamit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyamit"
+}
